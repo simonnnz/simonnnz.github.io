@@ -2,7 +2,7 @@
 Pictures Videos/
 # Source CAD: 145 MB, and one STL is over GitHub's 100 MB file limit. The site
 # only needs the extracted wireframes in edges\, which are built from it.
-CRC Swerve Drive Model/
+CAD/
 tools/__pycache__/
 index.backup.html
 # Older sites and their photos, kept locally only (907 MB of originals)

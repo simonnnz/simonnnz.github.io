@@ -42,7 +42,8 @@ PICK = {
         "Automatic ChessBoard MK3 Top Shot.PNG",
         "MK3 Open.jpeg",
         "MK3 Open 2.HEIC",
-        "MK3 At comp.HEIC",
+        "MK3 At comp.png",      # HEIC data under a .png name; Pillow reads it by content
+
         "MK3 Decent.mov",
         "MK3 Playing bad.MOV",
         "MK2 Moving.MOV",

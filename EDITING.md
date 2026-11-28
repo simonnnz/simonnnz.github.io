@@ -11,6 +11,17 @@ Portfolio\
   preview.bat     starts a local server so you can see your changes
   edges\          the generated .bin files (don't edit these by hand)
   tools\          the extraction scripts
+  media\          web-sized photos and videos (made by tools\make_media.py)
+```
+
+These folders stay on this computer only (git ignores them):
+
+```
+  Pictures Videos\   original photos and videos, one folder per project.
+                     In Check-Mate, only the files at the top go on the site;
+                     "Not on site" holds the rest.
+  CAD\               source CAD (STL, STEP) the wireframes are built from
+  _old\              the earlier versions of the site
 ```
 
 ## Seeing your changes

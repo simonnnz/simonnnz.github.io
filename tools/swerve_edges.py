@@ -3,7 +3,7 @@ Builds the CRC swerve module wireframes.
 
     python tools\swerve_edges.py
 
-Reads the four STLs in "CRC Swerve Drive Model\" and writes edges\swerve-*.bin.
+Reads the four STLs in "CAD\CRC Swerve Drive\" and writes edges\swerve-*.bin.
 
 Unlike build.py, these parts are animated against each other, so they can't
 each be centred on themselves. Everything goes into ONE shared frame instead:
@@ -29,7 +29,7 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(HERE, "tools"))
 from extract_edges import extract, extract_silhouettes
 
-SRC = os.path.join(HERE, "CRC Swerve Drive Model")
+SRC = os.path.join(HERE, "CAD", "CRC Swerve Drive")
 OUT = os.path.join(HERE, "edges")
 
 AXIS = (0.0, -184.91, 120.0)    # mm, CAD coordinates

@@ -22,7 +22,7 @@ import sys
 import numpy as np
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.join(HERE, "CRC Swerve Drive Model", "CRC 2026 v35.stl")
+SRC = os.path.join(HERE, "CAD", "CRC Swerve Drive", "CRC 2026 v35.stl")
 ANGLE = float(sys.argv[1]) if len(sys.argv) > 1 else 35.0     # degrees
 MIN_LEN = float(sys.argv[2]) if len(sys.argv) > 2 else 8.0    # mm
 NAME = sys.argv[3] if len(sys.argv) > 3 else "crc-robot"
