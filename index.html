@@ -1504,14 +1504,6 @@ footer { padding:4rem 0 5rem; border-top:1px solid var(--line); }
                 </div>
               </div>
 
-              <p data-t="rl.norm"><!--@rl.norm-->The inputs are normalized with statistics collected during training, and
-                 the network only works with those exact statistics. If the weights get exported
-                 without them, the export still passes its own check but the robot behaves
-                 wrongly. That happened once, so the export script now won't run without the
-                 matching statistics file.<!--/@--></p>
-              <p data-t="rl.export"><!--@rl.export-->The weights also export to a C header for the microcontroller. I checked
-                 the C forward pass against the Python network, and the outputs match to within
-                 4&times;10<sup>&minus;7</sup>.<!--/@--></p>
             </div>
           </div>
         </div>
@@ -1555,16 +1547,6 @@ footer { padding:4rem 0 5rem; border-top:1px solid var(--line); }
                  terrain gets rougher, the pushes get harder, and the robot's physical parameters
                  are randomized over wider ranges.<!--/@--></p>
 
-              <div data-t="rl.learned"><b>What I had to work out</b><!--@rl.learned-->
-                Partway through one run, episode length dropped from 1860 to 1160 steps. It
-                looked like the normal dip when the curriculum gets harder, but it was a bug. The
-                crouch command limit had been calculated from nominal motor values, and once the
-                randomization widened, 92.5% of the simulated robots physically couldn't hold the
-                commanded pose. I only found it by checking why episodes ended, not just how long
-                they lasted. A second bug computed the velocity reward in the world frame instead
-                of the robot's frame, so it measured the wrong axis whenever the robot turned.
-                Forward speed tracking was stuck at 52% of the command until I fixed
-                it.<!--/@--></div>
             </div>
           </div>
         </div>
@@ -1653,12 +1635,6 @@ footer { padding:4rem 0 5rem; border-top:1px solid var(--line); }
                  over 24&nbsp;mm steps. The hardware-limited policy fell on 18&nbsp;mm steps in all
                  8 test runs. Episode survival went from about 50% to 81%.<!--/@--></p>
 
-              <div data-t="rl.demo-limits"><b>What didn't improve</b><!--@rl.demo-limits-->
-                Forward speed still undershoots, reaching 1.24 m/s when asked for 1.8, and it
-                still doesn't follow ride height commands. The hardware-limited policy has both of
-                these problems too, so they aren't caused by a lack of torque. A push that lands
-                while it's driving and turning at the same time still knocks it over in five of
-                six runs.<!--/@--></div>
             </div>
           </div>
         </div>
